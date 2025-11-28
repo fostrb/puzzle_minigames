@@ -1,0 +1,14 @@
+{
+    "2": [
+        "S-band",
+        "sos sos sos"
+    ],
+    "8": [
+        "X-band",
+        "cq cq cq"
+    ],
+    "32": [
+        "Ka-band",
+        "test"
+    ]
+}
