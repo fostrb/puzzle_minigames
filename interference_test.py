@@ -8,8 +8,8 @@ import sounddevice as sd
 SAMPLES_PER_SECOND = 44100
 SAMPLES_PER_SECOND = 44100
 FREQUENCY_IN_HZ = 700  # The tone of the Morse code
-SIGNAL_STRENGTH = 0.6  # Weak signal = High noise
-MAX_NOISE_AMPLITUDE = 0.5
+SIGNAL_STRENGTH = 0.4  # Weak signal = High noise
+MAX_NOISE_AMPLITUDE = 0.4
 NOISE_AMPLITUDE = MAX_NOISE_AMPLITUDE * (1.0 - SIGNAL_STRENGTH)
 
 
